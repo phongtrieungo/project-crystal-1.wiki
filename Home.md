@@ -11,4 +11,4 @@ Project Crystal is an open-source JRPG engine project in **Phase 0 technical dis
 
 ## Current phase
 
-The Apple Silicon, headless replay, and browser audits are complete. The [provenance audit](https://github.com/phongtrieungo/project-crystal-1/issues/4) remains open. The Phase 0 adoption decision follows the audit evidence. [Phase 0 milestone](https://github.com/phongtrieungo/project-crystal-1/milestone/1)
+The Apple Silicon, headless replay, browser, and [provenance audits](https://github.com/phongtrieungo/project-crystal-1/milestone/1) are complete. The maintainer’s core and frontend adoption decisions remain pending. [Reviewed evidence](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/technical-concept.md) [Phase 0 milestone](https://github.com/phongtrieungo/project-crystal-1/milestone/1)
