@@ -1,0 +1,5 @@
+# Technical concept
+
+Consult the repository's technical-concept section before drafting or implementing a feature. Record the current main revision, the relevant evidence and decisions, and the checks that will detect conflicts. Delivery reviewers verify this comparison and update the baseline with newly reviewed findings. [Current technical-concept](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/technical-concept.md)
+
+The technical baseline covers the candidate Apple Silicon build, headless state access, deterministic replay and the browser integration probe. Each finding links to its scope and limitations. The architecture decisions record the maintainer's adoption choices. [Knowledge base](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/README.md) · [Architecture decisions](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/adr/README.md) · [System design](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/architecture/system-design.md)
