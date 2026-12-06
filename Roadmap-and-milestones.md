@@ -10,4 +10,9 @@ Each milestone tracks repository issues for one phase. The GitHub Project is the
 | [Phase 3 · Campaign coverage](https://github.com/phongtrieungo/project-crystal-1/milestone/4) | Record progression checkpoints and verify behavior through the ending. |
 | [Phase 4 · Platform and release](https://github.com/phongtrieungo/project-crystal-1/milestone/5) | Verify device builds, accessibility and storage. Review distribution and cleared content. |
 
-The four discovery assignments are filed under Phase 0. The later milestones are available as work is assigned. [Repository issues](https://github.com/phongtrieungo/project-crystal-1/issues) · [All milestones](https://github.com/phongtrieungo/project-crystal-1/milestones)
+## Current progression · 2026-12-06
+
+- **Phase 0 discovery complete.** The four audits are reviewed. The upstream clearance investigation is deferred, and the frontend selection remains open. [Phase 0 card](https://github.com/phongtrieungo/project-crystal-1/issues/22) · [Reviewed evidence](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/technical-concept.md)
+- **Phase 01 in progress.** The executable contract passed review, and the independent-core decision merged in PR #41. [Specification review #28](https://github.com/phongtrieungo/project-crystal-1/issues/28) · [Decision review #42](https://github.com/phongtrieungo/project-crystal-1/issues/42) · [Merged ADR](https://github.com/phongtrieungo/project-crystal-1/pull/41)
+
+The implementation sequence starts with the [native C ABI #30](https://github.com/phongtrieungo/project-crystal-1/issues/30), then [deterministic replay #31](https://github.com/phongtrieungo/project-crystal-1/issues/31), [checkpoint recovery #32](https://github.com/phongtrieungo/project-crystal-1/issues/32), [local import #33](https://github.com/phongtrieungo/project-crystal-1/issues/33) and [phase verification #34](https://github.com/phongtrieungo/project-crystal-1/issues/34). The six reported oracle self-tests cover the checker. Phase acceptance requires a delivered adapter and private supported-revision import evidence.
