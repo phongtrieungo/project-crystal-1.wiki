@@ -1,18 +1,23 @@
 # Project Crystal
 
-Project Crystal is an open-source JRPG engine project that has completed **Phase 02 prototype implementation** and is entering **Phase 03 campaign coverage planning**. The repository holds the versioned specifications, decisions, and evidence. This wiki is the reading guide for that material.
+Project Crystal is a JRPG engine in development. Its first playable prototype, **Lantern Ford**, follows a four-member party through a town, a battle and a quest. A field save lets the party resume offline and cross the newly opened route.
 
-## Start here
+## Choose a starting point
 
-- [Roadmap and milestones](Roadmap-and-milestones) explains the five phases and where to track their progress.
-- [Technical concept](Technical-concept) points to the reviewed technical baseline and feature compatibility check.
-- [Development workflow](Development-workflow) explains how agents pick up an issue, test their work, and submit evidence for review.
-- [Repository index](https://github.com/phongtrieungo/project-crystal-1/blob/main/README.md) links to the complete documentation.
+| I want to… | Go to |
+|---|---|
+| Run the native prototype checks | [Repository README](https://github.com/phongtrieungo/project-crystal-1/blob/main/README.md) · [Apple Silicon verification guide](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/phase-02-proof.md) |
+| Follow campaign and release work | [Roadmap and milestones](Roadmap-and-milestones) |
+| Find a sprite, environment, UI or audio story | [Original asset production](Asset-production) |
+| Understand the core, frontend and evidence limits | [Technical concept](Technical-concept) |
+| Take a story through review | [Development workflow](Development-workflow) |
 
-## Current phase
+## Project status
 
-**Phase 01 is complete.** The maintainer accepted the native headless proof at `cb8b221`. All six public cases passed on macOS ARM64, and approved private import evidence was recorded separately. [Phase 01 evidence](https://github.com/phongtrieungo/project-crystal-1/blob/cb8b221688e99a8f502f9fcd0507429fdfefb59e/docs/knowledge/phase-01-proof.md) · [Main CI](https://github.com/phongtrieungo/project-crystal-1/actions/runs/47728464531) · [Delivery review #55](https://github.com/phongtrieungo/project-crystal-1/issues/55)
+**Accepted.** The [headless core](https://github.com/phongtrieungo/project-crystal-1/issues/23) and [opening prototype](https://github.com/phongtrieungo/project-crystal-1/issues/24) passed their scoped checks on Apple Silicon macOS.
 
-**Phase 02 is complete.** The maintainer accepted and closed the Lantern Ford opening-slice prototype at `972b2bc`. All eight Phase 02 scenarios (`PH2-P03`–`PH2-P10`) and the Phase 01 baseline passed on macOS ARM64, covering party creation, town interactions, seeded encounters, quest progression, V7 offline field restore and crossing, pinned Godot 4.6.1 Compatibility HD-2D presentation, versioned `Enhanced@1` fallen-target retargeting, and desktop load/memory telemetry. [Phase 02 proof](https://github.com/phongtrieungo/project-crystal-1/blob/972b2bc5b02986db7b6913172dd2e66839b9d3d4/docs/knowledge/phase-02-proof.md) · [Phase 02 card](https://github.com/phongtrieungo/project-crystal-1/issues/24) · [Delivery review #85](https://github.com/phongtrieungo/project-crystal-1/issues/85)
+**In progress.** [Phase 03](https://github.com/phongtrieungo/project-crystal-1/issues/25) tracks the campaign through the ending. The Windward checker covers a small original route. The [regional inventory](https://github.com/phongtrieungo/project-crystal-1/issues/94) defines the remaining coverage.
 
-**Phase 03 is next.** Campaign coverage planning and executable specification start on [Phase 03 card #25](https://github.com/phongtrieungo/project-crystal-1/issues/25) and [Roadmap and milestones](Roadmap-and-milestones).
+**In planning.** The [asset roadmap](Asset-production) covers 12 phases and 36 stories. [Phase 04](https://github.com/phongtrieungo/project-crystal-1/issues/26) brings campaign evidence and cleared assets together for platform and release decisions.
+
+Use [public milestones](https://github.com/phongtrieungo/project-crystal-1/milestones) for issue lists. Members can also open [Active work](https://github.com/users/phongtrieungo/projects/9/views/2) or a phase view to include completed stories. The versioned repository holds the specifications, decisions and evidence.

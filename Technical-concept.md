@@ -15,3 +15,16 @@ The technical baseline covers the candidate Apple Silicon build, headless state 
 - **Integrated offline proof (`P10`):** `verify_phase02.py` verifies `PH2-P03`–`PH2-P10`, the Phase 01 baseline, offline 0/10 ms restore parity, cleared repository inventory, import/crossing fault detection, and macOS ARM64 load/memory telemetry (~1.23 s wall-clock, ~240 MiB peak RSS). [Phase 02 proof](https://github.com/phongtrieungo/project-crystal-1/blob/972b2bc5b02986db7b6913172dd2e66839b9d3d4/docs/knowledge/phase-02-proof.md) · [Delivery review #85](https://github.com/phongtrieungo/project-crystal-1/issues/85)
 
 Sustained 1080p FPS, browser gameplay save persistence, non-macOS desktop platforms, mobile, final art, notarized release packaging and private upstream Classic ROM parity remain tracked separately. [Technical-concept index](https://github.com/phongtrieungo/project-crystal-1/blob/972b2bc5b02986db7b6913172dd2e66839b9d3d4/docs/knowledge/technical-concept.md#current-technical-evidence) · [Phase 02 card](https://github.com/phongtrieungo/project-crystal-1/issues/24)
+
+## What the newer checks establish
+
+The [Windward contract](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/phase-03/README.md) defines five campaign scenarios. From the repository root, run these checks with Python 3.
+
+```sh
+python3 specs/phase-03/check.py --self-test
+python3 -B specs/phase-03/test_checker.py
+```
+
+The transport test deliberately drops the seal on restart and expects the checker to reject step 19. The corrected response passes. These [checker results](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/campaign-contract.md) exercise synthetic responses. Real campaign saves and regional coverage require the delivered game and adapter.
+
+The [asset proposal](https://github.com/phongtrieungo/project-crystal-1/pull/133) checks evidence references and declared origin. Reviewers must inspect the actual sources, artwork, audio and rights records. The [Phase 04 proposal](https://github.com/phongtrieungo/project-crystal-1/pull/104) checks release report consistency. Reviewers must verify the builds and measurements on each claimed device.

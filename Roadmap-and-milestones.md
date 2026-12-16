@@ -6,11 +6,31 @@ Each milestone tracks repository issues for one phase. The GitHub Project is the
 |---|---|
 | [Phase 0 · Technical discovery](https://github.com/phongtrieungo/project-crystal-1/milestone/1) | Review the build, replay, browser and provenance evidence. Record the core and frontend decisions. |
 | [Phase 1 · Core proof](https://github.com/phongtrieungo/project-crystal-1/milestone/2) | Verify a headless command and replay contract, local content import and a semantic world and battle trace. |
-| [Phase 2 · Cornelia prototype](https://github.com/phongtrieungo/project-crystal-1/milestone/3) | Meet the planned opening slice acceptance criteria for gameplay, presentation, enhanced rules and save recovery. |
+| [Phase 2 · Cornelia prototype](https://github.com/phongtrieungo/project-crystal-1/milestone/3) | Verify the original Lantern Ford route, presentation, enhanced targeting and save recovery. |
 | [Phase 3 · Campaign coverage](https://github.com/phongtrieungo/project-crystal-1/milestone/4) | Record progression checkpoints and verify behavior through the ending. |
 | [Phase 4 · Platform and release](https://github.com/phongtrieungo/project-crystal-1/milestone/5) | Verify device builds, accessibility and storage. Review distribution and cleared content. |
 
-## Current progression · 2026-12-09
+## Current work
+
+| Track | Where to start | Exit evidence |
+|---|---|---|
+| [Phase 03 · Campaign #25](https://github.com/phongtrieungo/project-crystal-1/issues/25) | [Windward contract](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/phase-03/README.md) · [Stories](https://github.com/users/phongtrieungo/projects/9/views/3) | A connected route through the ending, restored checkpoints and reviewed comparisons. |
+| [A01–A12 · Original asset production](Asset-production) | [Art direction #120](https://github.com/phongtrieungo/project-crystal-1/issues/120) · [Planning PR #133](https://github.com/phongtrieungo/project-crystal-1/pull/133) | An integrated scene, reproducible asset pack, source inventory and notices. |
+| [Phase 04 · Platforms and release #26](https://github.com/phongtrieungo/project-crystal-1/issues/26) | [Planning PR #104](https://github.com/phongtrieungo/project-crystal-1/pull/104) · [Stories](https://github.com/users/phongtrieungo/projects/9/views/4) | Verified builds, explicit exclusions and approval for the exact artifacts and channels. |
+
+The Project views require access. Each public phase card also lists its stories and direct prerequisites.
+
+### Campaign coverage
+
+The [Phase 03 specification merged in #87](https://github.com/phongtrieungo/project-crystal-1/pull/87). Windward covers travel, promotion and equipment, battle rewards, checkpoint recovery and paired targeting. Follow [skiff travel #89](https://github.com/phongtrieungo/project-crystal-1/issues/89) and [regional inventory #94](https://github.com/phongtrieungo/project-crystal-1/issues/94) for the first two paths. [Desktop play #97](https://github.com/phongtrieungo/project-crystal-1/issues/97) and [private comparison #98](https://github.com/phongtrieungo/project-crystal-1/issues/98) feed [campaign verification #99](https://github.com/phongtrieungo/project-crystal-1/issues/99).
+
+### Platform and release planning
+
+The proposed matrix covers [macOS](https://github.com/phongtrieungo/project-crystal-1/issues/111), [Windows](https://github.com/phongtrieungo/project-crystal-1/issues/112), [Linux](https://github.com/phongtrieungo/project-crystal-1/issues/113), [Android](https://github.com/phongtrieungo/project-crystal-1/issues/114), [iOS](https://github.com/phongtrieungo/project-crystal-1/issues/115) and [Web](https://github.com/phongtrieungo/project-crystal-1/issues/116). Each candidate needs device results for controls, storage, accessibility, offline play and performance. Track gaps and exclusions on the target issue.
+
+[Packaging #117](https://github.com/phongtrieungo/project-crystal-1/issues/117) requires target decisions, [provenance review #107](https://github.com/phongtrieungo/project-crystal-1/issues/107) and [asset handoff #169](https://github.com/phongtrieungo/project-crystal-1/issues/169). The maintainer considers packaging and campaign evidence together in [#118](https://github.com/phongtrieungo/project-crystal-1/issues/118) before [publication #119](https://github.com/phongtrieungo/project-crystal-1/issues/119).
+
+## Accepted milestones
 
 **Phase 0 discovery is complete.** Reuse of FF1-recomp remains deferred. [Reviewed discovery evidence](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/technical-concept.md)
 
@@ -30,5 +50,3 @@ Each milestone tracks repository issues for one phase. The GitHub Project is the
 | [P08 · #63](https://github.com/phongtrieungo/project-crystal-1/issues/63) | Merged at `d61eafc`. Original Lantern Ford HD-2D town and battle presentation, keyboard controls, quality/motion/scale options and readability captures. [Evidence](https://github.com/phongtrieungo/project-crystal-1/blob/d61eafc1f9b93b340c486415b3e39979076da73a/docs/knowledge/hd-2d-presentation.md) · [Review #81](https://github.com/phongtrieungo/project-crystal-1/issues/81) |
 | [P09 · #64](https://github.com/phongtrieungo/project-crystal-1/issues/64) | Merged at `c9548e6`. Versioned `Enhanced@1` fallen-target retargeting alongside `Classic@1` baseline and V7 profile-isolated saves. [Evidence](https://github.com/phongtrieungo/project-crystal-1/blob/c9548e68d77a03e7a9bc3fb190865b1b4e535e60/docs/knowledge/enhanced-targeting.md) · [Review #83](https://github.com/phongtrieungo/project-crystal-1/issues/83) |
 | [P10 · #65](https://github.com/phongtrieungo/project-crystal-1/issues/65) | Merged at `972b2bc`. Integrated offline Phase 02 desktop verification (`PH2-P03`–`PH2-P10` + Phase 01), fault controls, desktop telemetry and browser feasibility accounting. [Phase 02 proof](https://github.com/phongtrieungo/project-crystal-1/blob/972b2bc5b02986db7b6913172dd2e66839b9d3d4/docs/knowledge/phase-02-proof.md) · [Review #85](https://github.com/phongtrieungo/project-crystal-1/issues/85) |
-
-**Phase 03 is next.** Track campaign progression planning on [Phase 03 card #25](https://github.com/phongtrieungo/project-crystal-1/issues/25) and [Phase 03 milestone](https://github.com/phongtrieungo/project-crystal-1/milestone/4).

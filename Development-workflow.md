@@ -8,3 +8,13 @@
 ## GitHub tracking fields
 
 Agents set the issue type, milestone, relevant labels and known ownership when publishing. Pull requests and delivery reviews carry the work milestone and relevant labels. Use Project operations for cross-phase upkeep. [Tracking workflow](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/tracking.md)
+
+## Finding work and checking blockers
+
+Open the [campaign view](https://github.com/users/phongtrieungo/projects/9/views/3), [release view](https://github.com/users/phongtrieungo/projects/9/views/4) or an [asset phase](Asset-production). These tables include completed stories. [Active work](https://github.com/users/phongtrieungo/projects/9/views/2) shows open items across phases. Without Project access, follow the [public milestones](https://github.com/phongtrieungo/project-crystal-1/milestones) to the parent issue and its child stories.
+
+**Depends on** lists direct prerequisites. **Required by** lists the stories that depend on this one. A completed prerequisite stays in the list. Check the linked issue’s state, merged revision, review and remaining inputs before starting work.
+
+Edit dependencies in GitHub issue relationships. These links are authoritative. The [dependency sync](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/phase03-dependencies.md) covers Phase 03 only. When changing Phase 04 or asset dependencies, update the two Project columns on both affected stories and check any cross-phase links.
+
+For original assets, review the [source and handoff requirements](Asset-production#what-each-handoff-needs). Planning approval alone does not authorize asset generation, dependency adoption or distribution.
