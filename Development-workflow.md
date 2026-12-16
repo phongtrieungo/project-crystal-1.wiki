@@ -15,6 +15,6 @@ Open the [campaign view](https://github.com/users/phongtrieungo/projects/9/views
 
 **Depends on** lists direct prerequisites. **Required by** lists the stories that depend on this one. A completed prerequisite stays in the list. Check the linked issue’s state, merged revision, review and remaining inputs before starting work.
 
-Edit dependencies in GitHub issue relationships. These links are authoritative. The [dependency sync](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/phase03-dependencies.md) covers Phase 03 only. When changing Phase 04 or asset dependencies, update the two Project columns on both affected stories and check any cross-phase links.
+Edit dependencies in GitHub issue relationships. These links are authoritative. [PR #174](https://github.com/phongtrieungo/project-crystal-1/pull/174) extends the scheduled sync from Phase 03 to Phase 04 and all 12 asset views. Check the [operations guide](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/phase03-dependencies.md) and the latest successful [sync job](https://github.com/phongtrieungo/project-crystal-1/actions/workflows/phase03-dependencies.yml) for coverage. Until a run reports 14 views, verify cross-phase references on both stories manually.
 
 For original assets, review the [source and handoff requirements](Asset-production#what-each-handoff-needs). Planning approval alone does not authorize asset generation, dependency adoption or distribution.
