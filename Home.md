@@ -1,6 +1,10 @@
 # Project Crystal
 
-Project Crystal is a JRPG engine in development. In **Tideway**, guide a four-member party from Lantern Ford to Dawn Beacon. Choose Classic or Enhanced, unlock the skiff and take the direct route or visit Rain Shrine. [Play offline on Apple Silicon](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/tideway-desktop.md).
+Project Crystal is a JRPG engine in development. Choose a local Apple Silicon playtest.
+
+**[Chapter 01 · The Fading Light](Chapter-01)** — Walk through Lantern Ford, meet Sen, save and reopen the game, then enter Reedwood. Allow 2–3 minutes. The first encounter is the current stopping point.
+
+**Tideway** — In the completed Phase 03 prototype, guide a four-member party from Lantern Ford to Dawn Beacon. Choose Classic or Enhanced, unlock the skiff and take the direct route or visit Rain Shrine. [Play offline on Apple Silicon](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/tideway-desktop.md).
 
 ## Choose a starting point
 
@@ -13,6 +17,8 @@ Project Crystal is a JRPG engine in development. In **Tideway**, guide a four-me
 | Take a story through review | [Development workflow](Development-workflow) |
 
 ## Project status
+
+**Chapter 01 is in development.** [Movement and offline saves](https://github.com/phongtrieungo/project-crystal-1/pull/208) are merged. [Track the village playtest](https://github.com/phongtrieungo/project-crystal-1/issues/199) and its art dependencies on the [chapter card](https://github.com/phongtrieungo/project-crystal-1/issues/193).
 
 **Accepted.** The [headless core](https://github.com/phongtrieungo/project-crystal-1/issues/23) and [opening prototype](https://github.com/phongtrieungo/project-crystal-1/issues/24) passed their scoped checks on Apple Silicon macOS.
 

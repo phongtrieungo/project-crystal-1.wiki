@@ -14,6 +14,7 @@ Each milestone tracks repository issues for one phase. The GitHub Project is the
 
 | Track | Where to start | Exit evidence |
 |---|---|---|
+| [Chapter 01 · The Fading Light](Chapter-01) | [Chapter #193](https://github.com/phongtrieungo/project-crystal-1/issues/193) · [Milestone](https://github.com/phongtrieungo/project-crystal-1/milestone/19) · [Stories](https://github.com/users/phongtrieungo/projects/9/views/17) | [Four Mac playtests](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/chapter-01/README.md#mac-playtests-and-ownership) culminating in the ferry rescue and a completed save. |
 | [A01–A12 · Original asset production](Asset-production) | [Art direction #120](https://github.com/phongtrieungo/project-crystal-1/issues/120) · [Planning PR #133](https://github.com/phongtrieungo/project-crystal-1/pull/133) | An integrated scene, reproducible asset pack, source inventory and notices. |
 | [Phase 04 · Platforms and release #26](https://github.com/phongtrieungo/project-crystal-1/issues/26) | [Planning PR #104](https://github.com/phongtrieungo/project-crystal-1/pull/104) · [Stories](https://github.com/users/phongtrieungo/projects/9/views/4) | Verified builds, explicit exclusions and approval for the exact artifacts and channels. |
 

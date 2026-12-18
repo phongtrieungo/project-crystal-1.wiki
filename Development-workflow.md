@@ -11,7 +11,7 @@ Agents set the issue type, milestone, relevant labels and known ownership when p
 
 ## Finding work and checking blockers
 
-Open the [campaign view](https://github.com/users/phongtrieungo/projects/9/views/3), [release view](https://github.com/users/phongtrieungo/projects/9/views/4) or an [asset phase](Asset-production). These tables include completed stories. [Active work](https://github.com/users/phongtrieungo/projects/9/views/2) shows open items across phases. Without Project access, follow the [public milestones](https://github.com/phongtrieungo/project-crystal-1/milestones) to the parent issue and its child stories.
+Open the [Chapter 01 view](https://github.com/users/phongtrieungo/projects/9/views/17), [campaign view](https://github.com/users/phongtrieungo/projects/9/views/3), [release view](https://github.com/users/phongtrieungo/projects/9/views/4) or an [asset phase](Asset-production). These tables include completed stories. [Active work](https://github.com/users/phongtrieungo/projects/9/views/2) shows open items across phases. Without Project access, follow the [public milestones](https://github.com/phongtrieungo/project-crystal-1/milestones) to the parent issue and its child stories.
 
 **Depends on** lists direct prerequisites. **Required by** lists the stories that depend on this one. A completed prerequisite stays in the list. Check the linked issue’s state, merged revision, review and remaining inputs before starting work.
 

@@ -2,7 +2,9 @@
 
 The asset roadmap builds on the [accepted campaign](Roadmap-and-milestones#accepted-milestones). The goal is a playable HD-2D scene in which an animated hero can enter a furnished house, follow a tree-lined path, cross a bridge, board a skiff and encounter an enemy near a cave. The team will create the art, music and sound effects for this route.
 
-Start with [the art direction guide](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/art-direction/hd-2d.md) and [A01 planning #132](https://github.com/phongtrieungo/project-crystal-1/issues/132). The [proposed contract](https://github.com/phongtrieungo/project-crystal-1/pull/133) defines evidence checks. [Review #134](https://github.com/phongtrieungo/project-crystal-1/issues/134) tracks acceptance. The proposed sprite dimensions, palette and camera still need visual trials.
+Start with [the art direction guide](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/art-direction/hd-2d.md) and [A01 planning #132](https://github.com/phongtrieungo/project-crystal-1/issues/132). The [merged planning contract](https://github.com/phongtrieungo/project-crystal-1/pull/133) defines evidence checks. [Review #134](https://github.com/phongtrieungo/project-crystal-1/issues/134) tracks acceptance. The proposed sprite dimensions, palette and camera still need visual trials.
+
+For [Chapter 01](Chapter-01), the first dependency is [contract approval #132](https://github.com/phongtrieungo/project-crystal-1/issues/132). The [scale and palette guide](https://github.com/phongtrieungo/project-crystal-1/issues/135) and [pack validation](https://github.com/phongtrieungo/project-crystal-1/issues/136) lead to [character designs](https://github.com/phongtrieungo/project-crystal-1/issues/137) and [walking animations](https://github.com/phongtrieungo/project-crystal-1/issues/138). The current field build uses temporary art.
 
 ## Find a story
 
