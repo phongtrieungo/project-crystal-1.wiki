@@ -1,6 +1,6 @@
 # Project Crystal
 
-Project Crystal is a JRPG engine in development. Its first playable prototype, **Lantern Ford**, follows a four-member party through a town, a battle and a quest. A field save lets the party resume offline and cross the newly opened route.
+Project Crystal is a JRPG engine in development. In **Tideway**, guide a four-member party from Lantern Ford to Dawn Beacon. Choose Classic or Enhanced, unlock the skiff and take the direct route or visit Rain Shrine. [Play offline on Apple Silicon](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/tideway-desktop.md).
 
 ## Choose a starting point
 
@@ -16,7 +16,7 @@ Project Crystal is a JRPG engine in development. Its first playable prototype, *
 
 **Accepted.** The [headless core](https://github.com/phongtrieungo/project-crystal-1/issues/23) and [opening prototype](https://github.com/phongtrieungo/project-crystal-1/issues/24) passed their scoped checks on Apple Silicon macOS.
 
-**In progress.** [Phase 03](https://github.com/phongtrieungo/project-crystal-1/issues/25) tracks the campaign through the ending. The Windward checker covers a small original route. The [regional inventory](https://github.com/phongtrieungo/project-crystal-1/issues/94) defines the remaining coverage.
+**Phase 03 is complete.** The maintainer accepted the 15-region campaign on Apple Silicon macOS. [Results and limits](Roadmap-and-milestones#accepted-milestones) · [Completed stories](https://github.com/users/phongtrieungo/projects/9/views/3)
 
 **In planning.** The [asset roadmap](Asset-production) covers 12 phases and 36 stories. [Phase 04](https://github.com/phongtrieungo/project-crystal-1/issues/26) brings campaign evidence and cleared assets together for platform and release decisions.
 

@@ -8,7 +8,7 @@
 
 **Track work**
 
-- [Campaign #25](https://github.com/phongtrieungo/project-crystal-1/issues/25)
+- [Completed campaign #25](https://github.com/phongtrieungo/project-crystal-1/issues/25)
 - [Asset pipeline #120](https://github.com/phongtrieungo/project-crystal-1/issues/120)
 - [Platforms and release #26](https://github.com/phongtrieungo/project-crystal-1/issues/26)
 - [Public milestones](https://github.com/phongtrieungo/project-crystal-1/milestones)

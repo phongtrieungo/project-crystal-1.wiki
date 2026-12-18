@@ -2,9 +2,13 @@
 
 Consult the repository's technical-concept section before drafting or implementing a feature. Record the current main revision, the relevant evidence and decisions, and the checks that will detect conflicts. Delivery reviewers verify this comparison and update the baseline with newly reviewed findings. [Current technical-concept](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/technical-concept.md)
 
-The technical baseline covers the candidate Apple Silicon build, headless state access, deterministic replay, the browser integration probe, and the verified Phase 01 and Phase 02 deliveries. Each finding links to its scope and limitations. The architecture decisions record the maintainer's adoption choices. [Knowledge base](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/README.md) · [Architecture decisions](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/adr/README.md) · [System design](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/architecture/system-design.md)
+The technical baseline covers the candidate Apple Silicon build, headless state access, deterministic replay, the browser integration probe, and the verified Phase 01–03 deliveries. Each finding links to its scope and limitations. The architecture decisions record the maintainer's adoption choices. [Knowledge base](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/README.md) · [Architecture decisions](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/adr/README.md) · [System design](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/architecture/system-design.md)
 
 ## Approved implementation
+
+**Phase 03 is complete.** The [Tideway contract](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/phase-03/tideway.md) extends the original campaign to 15 regions. Classic misses a fallen target at step 120. Enhanced redirects the strike to the living guard. Both paths retain the seal and finish with the same resources. V10 field checkpoints support offline resume. V11 combat state is for replay only.
+
+Run the [full verification procedure](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/phase-03-proof.md) with Godot 4.6.1 and its macOS template to compare the packaged game against the adapter. [Accepted scope and exclusions](Roadmap-and-milestones#accepted-milestones)
 
 **Phase 01 is complete.** The maintainer accepted the native headless proof at `cb8b221`. All six public cases passed on macOS ARM64, and approved private import evidence was recorded separately. [Phase 01 evidence](https://github.com/phongtrieungo/project-crystal-1/blob/cb8b221688e99a8f502f9fcd0507429fdfefb59e/docs/knowledge/phase-01-proof.md) · [Main CI](https://github.com/phongtrieungo/project-crystal-1/actions/runs/47728464531) · [Delivery review #55](https://github.com/phongtrieungo/project-crystal-1/issues/55)
 
@@ -25,6 +29,6 @@ python3 specs/phase-03/check.py --self-test
 python3 -B specs/phase-03/test_checker.py
 ```
 
-The transport test deliberately drops the seal on restart and expects the checker to reject step 19. The corrected response passes. These [checker results](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/campaign-contract.md) exercise synthetic responses. Real campaign saves and regional coverage require the delivered game and adapter.
+The transport test deliberately drops the seal on restart and expects the checker to reject step 19. The corrected response passes. These [checker results](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/campaign-contract.md) exercise synthetic responses. The full verification above also exercises the delivered game and adapter.
 
-The [asset proposal](https://github.com/phongtrieungo/project-crystal-1/pull/133) checks evidence references and declared origin. Reviewers must inspect the actual sources, artwork, audio and rights records. The [Phase 04 proposal](https://github.com/phongtrieungo/project-crystal-1/pull/104) checks release report consistency. Reviewers must verify the builds and measurements on each claimed device.
+The [asset contract](https://github.com/phongtrieungo/project-crystal-1/pull/133) checks evidence references and declared origin. Reviewers must inspect the actual sources, artwork, audio and rights records. The [Phase 04 contract](https://github.com/phongtrieungo/project-crystal-1/pull/104) checks release report consistency. Reviewers must verify the builds and measurements on each claimed device.

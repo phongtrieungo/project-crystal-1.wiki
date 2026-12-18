@@ -7,22 +7,17 @@ Each milestone tracks repository issues for one phase. The GitHub Project is the
 | [Phase 0 · Technical discovery](https://github.com/phongtrieungo/project-crystal-1/milestone/1) | Review the build, replay, browser and provenance evidence. Record the core and frontend decisions. |
 | [Phase 1 · Core proof](https://github.com/phongtrieungo/project-crystal-1/milestone/2) | Verify a headless command and replay contract, local content import and a semantic world and battle trace. |
 | [Phase 2 · Cornelia prototype](https://github.com/phongtrieungo/project-crystal-1/milestone/3) | Verify the original Lantern Ford route, presentation, enhanced targeting and save recovery. |
-| [Phase 3 · Campaign coverage](https://github.com/phongtrieungo/project-crystal-1/milestone/4) | Record progression checkpoints and verify behavior through the ending. |
+| [Phase 3 · Campaign coverage](https://github.com/phongtrieungo/project-crystal-1/milestone/4) | Completed on Apple Silicon through Dawn Beacon. [Decision #25](https://github.com/phongtrieungo/project-crystal-1/issues/25). |
 | [Phase 4 · Platform and release](https://github.com/phongtrieungo/project-crystal-1/milestone/5) | Verify device builds, accessibility and storage. Review distribution and cleared content. |
 
 ## Current work
 
 | Track | Where to start | Exit evidence |
 |---|---|---|
-| [Phase 03 · Campaign #25](https://github.com/phongtrieungo/project-crystal-1/issues/25) | [Windward contract](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/phase-03/README.md) · [Stories](https://github.com/users/phongtrieungo/projects/9/views/3) | A connected route through the ending, restored checkpoints and reviewed comparisons. |
 | [A01–A12 · Original asset production](Asset-production) | [Art direction #120](https://github.com/phongtrieungo/project-crystal-1/issues/120) · [Planning PR #133](https://github.com/phongtrieungo/project-crystal-1/pull/133) | An integrated scene, reproducible asset pack, source inventory and notices. |
 | [Phase 04 · Platforms and release #26](https://github.com/phongtrieungo/project-crystal-1/issues/26) | [Planning PR #104](https://github.com/phongtrieungo/project-crystal-1/pull/104) · [Stories](https://github.com/users/phongtrieungo/projects/9/views/4) | Verified builds, explicit exclusions and approval for the exact artifacts and channels. |
 
 The Project views require access. Each public phase card also lists its stories and direct prerequisites.
-
-### Campaign coverage
-
-The [Phase 03 specification merged in #87](https://github.com/phongtrieungo/project-crystal-1/pull/87). Windward covers travel, promotion and equipment, battle rewards, checkpoint recovery and paired targeting. Follow [skiff travel #89](https://github.com/phongtrieungo/project-crystal-1/issues/89) and [regional inventory #94](https://github.com/phongtrieungo/project-crystal-1/issues/94) for the first two paths. [Desktop play #97](https://github.com/phongtrieungo/project-crystal-1/issues/97) and [private comparison #98](https://github.com/phongtrieungo/project-crystal-1/issues/98) feed [campaign verification #99](https://github.com/phongtrieungo/project-crystal-1/issues/99).
 
 ### Platform and release planning
 
@@ -31,6 +26,15 @@ The proposed matrix covers [macOS](https://github.com/phongtrieungo/project-crys
 [Packaging #117](https://github.com/phongtrieungo/project-crystal-1/issues/117) requires target decisions, [provenance review #107](https://github.com/phongtrieungo/project-crystal-1/issues/107) and [asset handoff #169](https://github.com/phongtrieungo/project-crystal-1/issues/169). The maintainer considers packaging and campaign evidence together in [#118](https://github.com/phongtrieungo/project-crystal-1/issues/118) before [publication #119](https://github.com/phongtrieungo/project-crystal-1/issues/119).
 
 ## Accepted milestones
+
+**Phase 03 · Campaign coverage** was accepted on 2026-12-18 for Apple Silicon macOS. [PR #191](https://github.com/phongtrieungo/project-crystal-1/pull/191) merged at [`2eb5676`](https://github.com/phongtrieungo/project-crystal-1/commit/2eb56763ef13fdde003ff530de5f21a69f4c1296). The [phase card](https://github.com/phongtrieungo/project-crystal-1/issues/25) and [milestone](https://github.com/phongtrieungo/project-crystal-1/milestone/4) are closed. The [Project view](https://github.com/users/phongtrieungo/projects/9/views/3) retains completed stories and dependencies.
+
+| Evidence | Result |
+|---|---|
+| [Public campaign suite](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/phase-03/README.md) | All 51 cases passed twice. Windward supplies five controls. Tideway covers 15 regions, 27 exits and four journeys. |
+| [Offline desktop route](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/tideway-desktop.md) | Both profiles reached Dawn Beacon directly and via the shrine in two display settings. Eight rendered journeys and 304 process replacements passed. |
+| [Comparison register](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/tideway-comparison.md) | All 46 original Tideway cases are inapplicable to exact NES comparison. Reference combat, RNG, persistence and progression remain unresolved. |
+| [Three review gates](https://github.com/phongtrieungo/project-crystal-1/pull/191#issuecomment-7836503448) | Passed. [Release review #118](https://github.com/phongtrieungo/project-crystal-1/issues/118) still needs packaging and platform evidence. |
 
 **Phase 0 discovery is complete.** Reuse of FF1-recomp remains deferred. [Reviewed discovery evidence](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/technical-concept.md)
 
