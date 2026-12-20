@@ -6,6 +6,8 @@ Project Crystal is a JRPG engine in development. Choose a local Apple Silicon pl
 
 **Tideway** — In the completed Phase 03 prototype, guide a four-member party from Lantern Ford to Dawn Beacon. Choose Classic or Enhanced, unlock the skiff and take the direct route or visit Rain Shrine. [Play offline on Apple Silicon](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/tideway-desktop.md).
 
+[Chapter design](Chapter-design) covers the planned art style, enemy visibility, battle scenes and early Windows and Android trials.
+
 ## Choose a starting point
 
 | I want to… | Go to |

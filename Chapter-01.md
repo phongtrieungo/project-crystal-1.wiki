@@ -2,6 +2,8 @@
 
 Lantern Ford’s beacon has gone dark while the last ferry is still out. In the current build, your goal is to **get Sen’s forest pass and reach Reedwood**. The full rescue comes later.
 
+See [Chapter design](Chapter-design) for the planned encounter rules and battle presentation beyond this playtest.
+
 [Build and test on Apple Silicon](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/chapter-01-field.md) · [Story and playtests](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/chapter-01/README.md) · [Chapter tracker](https://github.com/phongtrieungo/project-crystal-1/issues/193)
 
 **Which sprites will I see?** The playable build uses temporary sprites. The [character movement preview](Asset-production#preview-character-movement) shows the new walk cycles in a separate scene. [#196](https://github.com/phongtrieungo/project-crystal-1/issues/196) tracks their integration into the chapter.

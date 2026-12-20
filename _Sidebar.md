@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Play Chapter 01](Chapter-01)
+- [Chapter design](Chapter-design)
 - [Preview character movement](Asset-production#preview-character-movement)
 - [Roadmap and milestones](Roadmap-and-milestones)
 - [Original asset production](Asset-production)
