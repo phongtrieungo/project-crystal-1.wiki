@@ -2,9 +2,32 @@
 
 The asset roadmap builds on the [accepted campaign](Roadmap-and-milestones#accepted-milestones). The goal is a playable HD-2D scene in which an animated hero can enter a furnished house, follow a tree-lined path, cross a bridge, board a skiff and encounter an enemy near a cave. The team will create the art, music and sound effects for this route.
 
-Start with [the art direction guide](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/art-direction/hd-2d.md) and [A01 planning #132](https://github.com/phongtrieungo/project-crystal-1/issues/132). The [merged planning contract](https://github.com/phongtrieungo/project-crystal-1/pull/133) defines evidence checks. [Review #134](https://github.com/phongtrieungo/project-crystal-1/issues/134) tracks acceptance. The proposed sprite dimensions, palette and camera still need visual trials.
+## Production status
 
-For [Chapter 01](Chapter-01), the first dependency is [contract approval #132](https://github.com/phongtrieungo/project-crystal-1/issues/132). The [scale and palette guide](https://github.com/phongtrieungo/project-crystal-1/issues/135) and [pack validation](https://github.com/phongtrieungo/project-crystal-1/issues/136) lead to [character designs](https://github.com/phongtrieungo/project-crystal-1/issues/137) and [walking animations](https://github.com/phongtrieungo/project-crystal-1/issues/138). The current field build uses temporary art.
+**[A01 is complete](https://github.com/phongtrieungo/project-crystal-1/issues/120).** The maintainer accepted the [evidence contract](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/assets/README.md), [pixel scale and camera guide](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/art-direction/hd-2d.md#original-art-guide--a01-s02) and [offline pack pipeline](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/asset-pack.md). The pack checks cover original synthetic sprites, meshes and sounds. Distribution clearance remains with A12.
+
+**[A02 is in progress](https://github.com/phongtrieungo/project-crystal-1/issues/121).** The [twelve class designs](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/role-designs.md) and [four-direction movement](https://github.com/phongtrieungo/project-crystal-1/pull/213) have merged. [Battle actions and atlas checks](https://github.com/phongtrieungo/project-crystal-1/issues/139) are the remaining A02 story. [Chapter 01 integration](https://github.com/phongtrieungo/project-crystal-1/issues/196) is a separate task covering the party, villagers and interaction poses.
+
+## Preview character movement
+
+On an Apple Silicon Mac, use Python 3, Apple command line tools and the official Godot 4.6.1 stable editor. Replace the editor path and run from the repository root. No export template, ROM or external artwork is required.
+
+```sh
+export GODOT=/path/to/Godot.app/Contents/MacOS/Godot
+python3 -B tests/assets/verify_walk.py --godot "$GODOT"
+```
+
+The command prints a temporary folder on its first line. Open that folder in Finder. Select one group of PNG files, press Space and use the arrow keys to inspect the sequence.
+
+| Files | What to look for |
+|---|---|
+| `cast-00.png` through `cast-47.png` | At 3×, compare six classes, six promoted looks marked + and the keeper, vendor and villager. The sequence turns south, west, north and east. |
+| `step-000.png` through `step-285.png` | At game scale, watch the party walk a square, stop, reverse, pass behind and in front of the sign, then enter Keeper’s Hall. |
+| `walk.pack` | The validated pack holds 15 atlases with 32 frames each. Every cell is 32×48 with a bottom-center pivot. |
+
+The [reviewed run](https://github.com/phongtrieungo/project-crystal-1/pull/213#issuecomment-7878738434) checked three party orders at normal and double speed against the same native route. Both rules profiles produced the same tile and facing history. Mirrored side poses can swap equipment sides. The [frame and timing guide](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/field-motion.md) documents the checks and limits.
+
+The [playable chapter](Chapter-01) still uses temporary sprites. Running this preview leaves the game and its saves unchanged.
 
 ## Find a story
 

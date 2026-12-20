@@ -4,6 +4,8 @@ Lantern Ford’s beacon has gone dark while the last ferry is still out. In the 
 
 [Build and test on Apple Silicon](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/chapter-01-field.md) · [Story and playtests](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/chapter-01/README.md) · [Chapter tracker](https://github.com/phongtrieungo/project-crystal-1/issues/193)
 
+**Which sprites will I see?** The playable build uses temporary sprites. The [character movement preview](Asset-production#preview-character-movement) shows the new walk cycles in a separate scene. [#196](https://github.com/phongtrieungo/project-crystal-1/issues/196) tracks their integration into the chapter.
+
 ## Start the Mac build
 
 Use the [Mac prerequisites](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/tideway-desktop.md#build-and-play-offline) to set `GODOT` and `TEMPLATE` for version 4.6.1. Run these commands from the repository root. Keep `--chapter` to build The Fading Light. Omitting it builds Tideway.
@@ -40,7 +42,7 @@ If the route is hard to follow, use the [tile-by-tile directions](https://github
 
 | Checkpoint | Remaining work |
 |---|---|
-| [PT-01 · Lantern Ford](https://github.com/phongtrieungo/project-crystal-1/issues/199) | [Character animation](https://github.com/phongtrieungo/project-crystal-1/issues/196), [environment art](https://github.com/phongtrieungo/project-crystal-1/issues/197), shopping, equipment and rest |
+| [PT-01 · Lantern Ford](https://github.com/phongtrieungo/project-crystal-1/issues/199) | [Character integration](https://github.com/phongtrieungo/project-crystal-1/issues/196), [environment art](https://github.com/phongtrieungo/project-crystal-1/issues/197), shopping, equipment and rest |
 | [PT-02 · Reedwood](https://github.com/phongtrieungo/project-crystal-1/issues/200) | Fight the prowler, gain a level and resume after quitting |
 | [PT-03 · Echo Cave](https://github.com/phongtrieungo/project-crystal-1/issues/201) | Explore both floors, align the mirrors and defeat the Warden |
 | [PT-04 · Ferry rescue](https://github.com/phongtrieungo/project-crystal-1/issues/202) | Restore the beacon, rescue the ferry and verify the ending with [full chapter testing](https://github.com/phongtrieungo/project-crystal-1/issues/205) |

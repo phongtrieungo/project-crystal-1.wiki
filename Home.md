@@ -12,6 +12,7 @@ Project Crystal is a JRPG engine in development. Choose a local Apple Silicon pl
 |---|---|
 | Run the native prototype checks | [Repository README](https://github.com/phongtrieungo/project-crystal-1/blob/main/README.md) · [Apple Silicon verification guide](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/phase-02-proof.md) |
 | Follow campaign and release work | [Roadmap and milestones](Roadmap-and-milestones) |
+| Inspect the new walk cycles | [Character movement preview](Asset-production#preview-character-movement) · [Chapter integration #196](https://github.com/phongtrieungo/project-crystal-1/issues/196) |
 | Find a sprite, environment, UI or audio story | [Original asset production](Asset-production) |
 | Understand the core, frontend and evidence limits | [Technical concept](Technical-concept) |
 | Take a story through review | [Development workflow](Development-workflow) |
@@ -24,6 +25,6 @@ Project Crystal is a JRPG engine in development. Choose a local Apple Silicon pl
 
 **Phase 03 is complete.** The maintainer accepted the 15-region campaign on Apple Silicon macOS. [Results and limits](Roadmap-and-milestones#accepted-milestones) · [Completed stories](https://github.com/users/phongtrieungo/projects/9/views/3)
 
-**In planning.** The [asset roadmap](Asset-production) covers 12 phases and 36 stories. [Phase 04](https://github.com/phongtrieungo/project-crystal-1/issues/26) brings campaign evidence and cleared assets together for platform and release decisions.
+**Original assets are in production.** [A01](https://github.com/phongtrieungo/project-crystal-1/issues/120) is complete. [A02](https://github.com/phongtrieungo/project-crystal-1/issues/121) has delivered character designs and field movement. Battle animation is next. [Phase 04](https://github.com/phongtrieungo/project-crystal-1/issues/26) brings campaign evidence and cleared assets together for platform and release decisions.
 
 Use [public milestones](https://github.com/phongtrieungo/project-crystal-1/milestones) for issue lists. Members can also open [Active work](https://github.com/users/phongtrieungo/projects/9/views/2) or a phase view to include completed stories. The versioned repository holds the specifications, decisions and evidence.

@@ -6,6 +6,8 @@ The technical baseline covers the candidate Apple Silicon build, headless state 
 
 ## Approved implementation
 
+**[Character movement](Asset-production#preview-character-movement)** uses the [offline asset pack](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/asset-pack.md). A separate Godot scene replays native field snapshots and checks sprite anchors, facing and depth order. The core owns the route. [Verification and limitations](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/field-motion.md)
+
 **[Chapter 01](Chapter-01) field movement is available.** The C core resolves movement, facing, collisions and transitions. Godot 4.6.1 Compatibility follows the party on Apple Silicon. The `fading-light@1` field saves isolate Classic and Enhanced and reject prototype files. [Field contract](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/chapter-01-field.md) · [Verification](https://github.com/phongtrieungo/project-crystal-1/pull/208#issuecomment-7845379120)
 
 **Phase 03 is complete.** The [Tideway contract](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/phase-03/tideway.md) extends the original campaign to 15 regions. Classic misses a fallen target at step 120. Enhanced redirects the strike to the living guard. Both paths retain the seal and finish with the same resources. V10 field checkpoints support offline resume. V11 combat state is for replay only.

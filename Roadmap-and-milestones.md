@@ -15,7 +15,7 @@ Each milestone tracks repository issues for one phase. The GitHub Project is the
 | Track | Where to start | Exit evidence |
 |---|---|---|
 | [Chapter 01 · The Fading Light](Chapter-01) | [Chapter #193](https://github.com/phongtrieungo/project-crystal-1/issues/193) · [Milestone](https://github.com/phongtrieungo/project-crystal-1/milestone/19) · [Stories](https://github.com/users/phongtrieungo/projects/9/views/17) | [Four Mac playtests](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/chapter-01/README.md#mac-playtests-and-ownership) culminating in the ferry rescue and a completed save. |
-| [A01–A12 · Original asset production](Asset-production) | [Art direction #120](https://github.com/phongtrieungo/project-crystal-1/issues/120) · [Planning PR #133](https://github.com/phongtrieungo/project-crystal-1/pull/133) | An integrated scene, reproducible asset pack, source inventory and notices. |
+| [A01–A12 · Original asset production](Asset-production) | [Characters #121](https://github.com/phongtrieungo/project-crystal-1/issues/121) · [Movement preview](Asset-production#preview-character-movement) | An integrated scene, reproducible asset pack, source inventory and notices. |
 | [Phase 04 · Platforms and release #26](https://github.com/phongtrieungo/project-crystal-1/issues/26) | [Planning PR #104](https://github.com/phongtrieungo/project-crystal-1/pull/104) · [Stories](https://github.com/users/phongtrieungo/projects/9/views/4) | Verified builds, explicit exclusions and approval for the exact artifacts and channels. |
 
 The Project views require access. Each public phase card also lists its stories and direct prerequisites.
@@ -27,6 +27,8 @@ The proposed matrix covers [macOS](https://github.com/phongtrieungo/project-crys
 [Packaging #117](https://github.com/phongtrieungo/project-crystal-1/issues/117) requires target decisions, [provenance review #107](https://github.com/phongtrieungo/project-crystal-1/issues/107) and [asset handoff #169](https://github.com/phongtrieungo/project-crystal-1/issues/169). The maintainer considers packaging and campaign evidence together in [#118](https://github.com/phongtrieungo/project-crystal-1/issues/118) before [publication #119](https://github.com/phongtrieungo/project-crystal-1/issues/119).
 
 ## Accepted milestones
+
+**A01 · Art direction and asset pipeline** closed on 2026-12-20. The [phase decision](https://github.com/phongtrieungo/project-crystal-1/issues/120) covers the planning contract, static scale trials and reproducible offline packs. [A02](https://github.com/phongtrieungo/project-crystal-1/issues/121) uses that pipeline for character work.
 
 **Phase 03 · Campaign coverage** was accepted on 2026-12-18 for Apple Silicon macOS. [PR #191](https://github.com/phongtrieungo/project-crystal-1/pull/191) merged at [`2eb5676`](https://github.com/phongtrieungo/project-crystal-1/commit/2eb56763ef13fdde003ff530de5f21a69f4c1296). The [phase card](https://github.com/phongtrieungo/project-crystal-1/issues/25) and [milestone](https://github.com/phongtrieungo/project-crystal-1/milestone/4) are closed. The [Project view](https://github.com/users/phongtrieungo/projects/9/views/3) retains completed stories and dependencies.
 
