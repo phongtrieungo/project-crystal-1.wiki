@@ -10,6 +10,8 @@ Project Crystal is a JRPG engine in development. Choose a local Apple Silicon pl
 
 [Enhanced Combat](Enhanced-Combat) explains the planned defensive commands, optional reactions and untimed path.
 
+[Campaign Narrative](Campaign-Narrative) introduces the four companions and the question of fate without revealing the ending.
+
 ## Choose a starting point
 
 | I want to… | Go to |

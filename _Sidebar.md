@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Play Chapter 01](Chapter-01)
+- [Campaign Narrative](Campaign-Narrative)
 - [Chapter design](Chapter-design)
 - [Enhanced Combat](Enhanced-Combat)
 - [Preview character movement](Asset-production#preview-character-movement)

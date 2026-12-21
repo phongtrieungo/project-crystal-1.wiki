@@ -10,6 +10,8 @@ The [defense teaching route](Enhanced-Combat) is planned for future battles. The
 
 **Which sprites will I see?** The playable build uses temporary sprites. The [character movement preview](Asset-production#preview-character-movement) shows the new walk cycles in a separate scene. [#196](https://github.com/phongtrieungo/project-crystal-1/issues/196) tracks their integration into the chapter.
 
+[Meet the party](Campaign-Narrative) and see how the planned story fits the wider campaign. The additional scenes are still in design.
+
 ## Start the Mac build
 
 Use the [Mac prerequisites](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/tideway-desktop.md#build-and-play-offline) to set `GODOT` and `TEMPLATE` for version 4.6.1. Run these commands from the repository root. Keep `--chapter` to build The Fading Light. Omitting it builds Tideway.
