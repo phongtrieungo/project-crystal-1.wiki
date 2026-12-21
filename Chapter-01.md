@@ -4,6 +4,8 @@ Lantern Ford’s beacon has gone dark while the last ferry is still out. In the 
 
 See [Chapter design](Chapter-design) for the planned encounter rules and battle presentation beyond this playtest.
 
+The [defense teaching route](Enhanced-Combat) is planned for future battles. The current playtest still stops before combat.
+
 [Build and test on Apple Silicon](https://github.com/phongtrieungo/project-crystal-1/blob/main/docs/knowledge/chapter-01-field.md) · [Story and playtests](https://github.com/phongtrieungo/project-crystal-1/blob/main/specs/chapter-01/README.md) · [Chapter tracker](https://github.com/phongtrieungo/project-crystal-1/issues/193)
 
 **Which sprites will I see?** The playable build uses temporary sprites. The [character movement preview](Asset-production#preview-character-movement) shows the new walk cycles in a separate scene. [#196](https://github.com/phongtrieungo/project-crystal-1/issues/196) tracks their integration into the chapter.

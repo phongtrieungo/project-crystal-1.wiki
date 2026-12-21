@@ -14,6 +14,8 @@ The maintainer approved four directions for The Fading Light. The [current Mac p
 
 **Windows and Android.** Once a Mac route includes battle and return, the team plans to compare offline play, input, performance and save recovery on Windows x86-64 and Android ARM64. These targets still need approved toolchains, native builds and device evidence. [Phase 04](Roadmap-and-milestones) owns release qualification.
 
+[Enhanced Combat](Enhanced-Combat) covers the planned responses to enemy attacks and how a player can finish the chapter without timing a button press.
+
 ## Review order
 
 After [Godot workflow acceptance](https://github.com/phongtrieungo/project-crystal-1/issues/228), review [the village composition](https://github.com/phongtrieungo/project-crystal-1/issues/230) and [encounter rules](https://github.com/phongtrieungo/project-crystal-1/issues/231) in parallel. Combine them in [the battle storyboard](https://github.com/phongtrieungo/project-crystal-1/issues/232), then use that route for [the platform test plan](https://github.com/phongtrieungo/project-crystal-1/issues/233). Each story covers design only.

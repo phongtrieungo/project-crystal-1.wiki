@@ -8,6 +8,8 @@ Project Crystal is a JRPG engine in development. Choose a local Apple Silicon pl
 
 [Chapter design](Chapter-design) covers the planned art style, enemy visibility, battle scenes and early Windows and Android trials.
 
+[Enhanced Combat](Enhanced-Combat) explains the planned defensive commands, optional reactions and untimed path.
+
 ## Choose a starting point
 
 | I want to… | Go to |
